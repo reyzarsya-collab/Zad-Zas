@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dari Reyza untuk Zaskia ❤️</title>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ffe6f0, #ffd6d6);
+        margin: 0;
+        padding: 0;
+        color: #333;
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+    header {
+        padding: 30px 10px;
+        font-size: 2rem;
+        font-weight: bold;
+        color: #ff4d6d;
+        animation: fadeInDown 1.5s ease;
+    }
+
+    .questions {
+        max-width: 600px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    .question {
+        background: white;
+        margin: 15px 0;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        font-size: 1.2rem;
+        cursor: pointer;
+        transform: translateY(50px);
+        opacity: 0;
+        transition: all 0.5s ease;
+    }
+
+    .question:hover {
+        background: #ffe6ec;
+        transform: scale(1.05);
+        box-shadow: 0 8px 20px rgba(255, 77, 109, 0.3);
+    }
+
+    /* Animations */
+    @keyframes fadeInDown {
+        from { opacity: 0; transform: translateY(-50px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(50px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+<body>
+
+<header>Dari Reyza untuk Zaskia ❤️</header>
+
+<div class="questions">
+    <div class="question">1. Gimana hari ini, sayang?</div>
+    <div class="question">2. Udah makan belum? 🍽️</div>
+    <div class="question">3. Lagi kangen aku nggak? 😘</div>
+    <div class="question">4. Hari ini senyum berapa kali? 😊</div>
+    <div class="question">5. Mau jalan bareng kapan lagi? 🚶‍♂️💖</div>
+    <div class="question">6. Apa yang bikin kamu bahagia hari ini?</div>
+    <div class="question">7. Kalau aku peluk sekarang, mau? 🤗</div>
+    <div class="question">8. Lagu favorit kamu hari ini apa? 🎶</div>
+    <div class="question">9. Mau aku bawain coklat atau es krim? 🍫🍦</div>
+    <div class="question">10. Apa rencana manis kita besok? 💕</div>
+</div>
+
+<script>
+    // Animasi muncul satu per satu
+    document.addEventListener("DOMContentLoaded", function() {
+        const questions = document.querySelectorAll(".question");
+        questions.forEach((q, i) => {
+            setTimeout(() => {
+                q.style.opacity = "1";
+                q.style.transform = "translateY(0)";
+            }, i * 200);
+        });
+    });
+
+    // Efek klik lucu
+    document.querySelectorAll(".question").forEach(q => {
+        q.addEventListener("click", () => {
+            q.style.background = "#ffccd5";
+            setTimeout(() => {
+                q.style.background = "white";
+            }, 500);
+        });
+    });
+</script>
+
+</body>
+</html>
